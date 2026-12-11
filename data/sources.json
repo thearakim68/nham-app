@@ -1,0 +1,82 @@
+[
+  {
+    "id": "src-foodpanda-deals",
+    "provider": "foodpanda",
+    "nameEn": "foodpanda Cambodia deals page",
+    "nameKh": "ទំព័រប្រូម៉ូសិន foodpanda កម្ពុជា",
+    "url": "https://www.foodpanda.com.kh/en/contents/deals",
+    "noteEn": "foodpanda's own deals page. It could not be auto-checked (the site refuses automated visits), so open it to see current vouchers.",
+    "noteKh": "ទំព័រប្រូម៉ូសិនផ្លូវការរបស់ foodpanda។ យើងមិនអាចពិនិត្យដោយស្វ័យប្រវត្តិបានទេ សូមបើកមើលដោយផ្ទាល់ដើម្បីឃើញប័ណ្ណបញ្ចុះតម្លៃបច្ចុប្បន្ន។",
+    "checkedAt": "2026-12-11T21:26:38+07:00"
+  },
+  {
+    "id": "src-foodpanda-phnom-penh",
+    "provider": "foodpanda",
+    "nameEn": "foodpanda Phnom Penh restaurants",
+    "nameKh": "ភោជនីយដ្ឋាន foodpanda នៅភ្នំពេញ",
+    "url": "https://www.foodpanda.com.kh/en/city/phnom-penh",
+    "noteEn": "Restaurant listing for Phnom Penh only; offers depend on your delivery address. Not auto-checked.",
+    "noteKh": "បញ្ជីភោជនីយដ្ឋានសម្រាប់ភ្នំពេញប៉ុណ្ណោះ ការផ្តល់ជូនអាស្រ័យលើអាសយដ្ឋានដឹកជញ្ជូនរបស់អ្នក។ មិនបានពិនិត្យដោយស្វ័យប្រវត្តិទេ។",
+    "checkedAt": "2026-12-11T21:26:38+07:00"
+  },
+  {
+    "id": "src-egets-telegram",
+    "provider": "egets",
+    "nameEn": "E-GetS official Telegram channel",
+    "nameKh": "ឆានែល Telegram ផ្លូវការរបស់ E-GetS",
+    "url": "https://t.me/s/e_gets",
+    "noteEn": "Public channel with several promo posts a day; it had fresh posts on 11 Dec 2026, each stating its own offer dates.",
+    "noteKh": "ឆានែលសាធារណៈដែលមានប្រកាសប្រូម៉ូសិនច្រើនក្នុងមួយថ្ងៃ មានប្រកាសថ្មីៗនៅថ្ងៃទី ១១ ធ្នូ ២០២៦ ហើយប្រកាសនីមួយៗបញ្ជាក់កាលបរិច្ឆេទផ្តល់ជូនរៀងខ្លួន។",
+    "checkedAt": "2026-12-11T21:26:38+07:00"
+  },
+  {
+    "id": "src-wownow-telegram",
+    "provider": "wownow",
+    "nameEn": "WOWNOW Food Delivery Telegram channel",
+    "nameKh": "ឆានែល Telegram របស់ WOWNOW Food Delivery",
+    "url": "https://t.me/s/wownow_fooddelivery",
+    "noteEn": "Public promo channel. The newest posts we could see covered offers ending in November 2026, so nothing from it is listed as live; check the channel and the app for newer posts.",
+    "noteKh": "ឆានែលប្រូម៉ូសិនសាធារណៈ។ ប្រកាសថ្មីបំផុតដែលយើងមើលឃើញ គឺការផ្តល់ជូនដែលបញ្ចប់ក្នុងខែវិច្ឆិកា ២០២៦ ដូច្នេះយើងមិនបង្ហាញវាជាការផ្តល់ជូនដែលកំពុងដំណើរការទេ សូមពិនិត្យឆានែល និងកម្មវិធីសម្រាប់ប្រកាសថ្មី។",
+    "checkedAt": "2026-12-11T21:26:38+07:00"
+  },
+  {
+    "id": "src-grabunlimited-help",
+    "provider": "grab",
+    "nameEn": "GrabUnlimited help page (Cambodia)",
+    "nameKh": "ទំព័រជំនួយ GrabUnlimited (កម្ពុជា)",
+    "url": "https://help.grab.com/passenger/en-kh/7587413229593",
+    "noteEn": "Grab's help article about its GrabUnlimited membership. It could not be auto-checked (the page showed an error), so price and benefits are not confirmed here.",
+    "noteKh": "អត្ថបទជំនួយរបស់ Grab អំពីសមាជិកភាព GrabUnlimited។ យើងមិនអាចពិនិត្យដោយស្វ័យប្រវត្តិបានទេ (ទំព័របង្ហាញកំហុស) ដូច្នេះតម្លៃ និងអត្ថប្រយោជន៍មិនទាន់បានបញ្ជាក់នៅទីនេះទេ។",
+    "checkedAt": "2026-12-11T21:26:38+07:00"
+  },
+  {
+    "id": "src-aba-promotions",
+    "provider": "bank",
+    "nameEn": "ABA Bank promotions",
+    "nameKh": "ប្រូម៉ូសិនរបស់ធនាគារ ABA",
+    "url": "https://www.ababank.com/promotions/",
+    "noteEn": "ABA's list of card and app promotions. It could not be auto-checked (the site refuses automated visits); look there for food and delivery offers.",
+    "noteKh": "បញ្ជីប្រូម៉ូសិនកាត និងកម្មវិធីរបស់ ABA។ យើងមិនអាចពិនិត្យដោយស្វ័យប្រវត្តិបានទេ សូមចូលមើលដើម្បីរកការផ្តល់ជូនអាហារ និងការដឹកជញ្ជូន។",
+    "checkedAt": "2026-12-11T21:26:38+07:00"
+  },
+  {
+    "id": "src-wing-surprise-box-foodpanda",
+    "provider": "bank",
+    "nameEn": "Wing Bank: foodpanda Surprise Box campaign",
+    "nameKh": "ធនាគារ Wing៖ យុទ្ធនាការ Surprise Box សម្រាប់ foodpanda",
+    "url": "https://www.wingbank.com.kh/en/promotion/get-up-to-5-off-at-foodpanda-from-surprise-box",
+    "noteEn": "Wing's campaign page for a chance-based foodpanda reward. It could not be auto-checked (no readable text was returned), so read the terms and dates on the page.",
+    "noteKh": "ទំព័រយុទ្ធនាការរបស់ Wing សម្រាប់រង្វាន់ foodpanda បែបសំណាង។ យើងមិនអាចពិនិត្យដោយស្វ័យប្រវត្តិបានទេ សូមអានលក្ខខណ្ឌ និងកាលបរិច្ឆេទនៅលើទំព័រនោះ។",
+    "checkedAt": "2026-12-11T21:26:38+07:00"
+  },
+  {
+    "id": "src-ppcbank-free-pandapro",
+    "provider": "bank",
+    "nameEn": "PPCBank: free pandapro with PPCBank Visa",
+    "nameKh": "PPCBank៖ pandapro ឥតគិតថ្លៃជាមួយកាត PPCBank Visa",
+    "url": "https://www.ppcbank.com.kh/free-pandapro-with-ppcbank-visa/",
+    "noteEn": "Checked 11 Dec 2026: the page describes a free 6-month pandapro plan with code VISA2PRO, paid by PPCBank Visa, until 31 March 2027, limited and first come first served.",
+    "noteKh": "បានពិនិត្យថ្ងៃទី ១១ ធ្នូ ២០២៦៖ ទំព័រនេះពិពណ៌នាអំពីគម្រោង pandapro ៦ ខែឥតគិតថ្លៃ ដោយប្រើកូដ VISA2PRO និងបង់ដោយកាត PPCBank Visa រហូតដល់ថ្ងៃទី ៣១ មីនា ២០២៧ មានចំនួនកំណត់ អ្នកមកមុនបានមុន។",
+    "checkedAt": "2026-12-11T21:26:38+07:00"
+  }
+]

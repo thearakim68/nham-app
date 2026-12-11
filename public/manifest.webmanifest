@@ -1,0 +1,15 @@
+{
+  "name": "NHAM — Cambodia food deals",
+  "short_name": "NHAM",
+  "description": "Source-linked food delivery discounts in Cambodia. Independent directory; no ordering or payments.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#FAF6EC",
+  "theme_color": "#FAF6EC",
+  "lang": "km",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
